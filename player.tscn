@@ -1,0 +1,26 @@
+[gd_scene load_steps=4 format=3 uid="uid://dskl0q11435ek"]
+
+[ext_resource type="Script" uid="uid://cc4ykd4s1v3ce" path="res://player.gd" id="1_4flbx"]
+[ext_resource type="PackedScene" uid="uid://dhg6836qvacux" path="res://echo prototype.glb" id="2_onrkg"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_onrkg"]
+height = 1.9515381
+
+[node name="Player" type="CharacterBody3D"]
+script = ExtResource("1_4flbx")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+
+[node name="echo prototype" parent="MeshInstance3D" instance=ExtResource("2_onrkg")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9788066, 0)
+shape = SubResource("CylinderShape3D_onrkg")
+
+[node name="Head" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.81614316, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Head"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5152341, 1.1791859)
+fov = 110.0

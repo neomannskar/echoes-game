@@ -1,0 +1,14 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Mono / C#
+.mono/
+.vscode/
+
+# Exported builds
+export/
+
+# OS files
+.DS_Store
+Thumbs.db
